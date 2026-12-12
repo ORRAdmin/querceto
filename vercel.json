@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "redirects": [
+    {
+      "source": "/q/xmas26",
+      "destination": "/discover",
+      "permanent": true
+    }
+  ]
+}
