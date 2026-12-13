@@ -1,0 +1,30 @@
+# QUERCETO — Tenuta di Querceto
+
+> Rooted in Tuscany. Inspired by the Mediterranean. Tenuta di Querceto is an agricultural estate of Querceto Greenworks S.S. in Gugena, San Godenzo (Province of Florence, Tuscany, Italy), producing independently analysed Tuscan extra virgin olive oil and traditional olives in brine.
+
+## Key Facts
+- **Brand**: QUERCETO (Tenuta di Querceto)
+- **Producer / Legal Entity**: Querceto Greenworks S.S.
+- **Location**: Località Gugena, Municipality of San Godenzo, Province of Florence (Firenze), Tuscany (Toscana), Italy
+- **Estate Land**: ~2 hectares historic olive grove (~200 olive trees) and 10+ hectares of west-south-west facing valley land undergoing agricultural restoration
+- **Cultural Heritage**: Union of Florentine/Tuscan agricultural traditions and the vision of a family with Maltese roots (reflected in the Maltese–Florentine gold emblem)
+- **2026 Harvest Independent Lab Analysis**:
+  - Free Acidity: **0.14%** (well below the 0.8% extra virgin threshold)
+  - Total Biophenols: **309 mg/kg**
+  - Sensory Panel Classification: **Extra Virgin**, zero detected sensory defects, positive fruitiness, bitterness, and pungency
+- **Bottle Formats**: 100 mL (Discovery Edition), 250 mL (Gift Edition), 500 mL (Signature Edition), 1 L, and 5 L
+- **Additional Products**: Traditional Olives in Brine
+
+## Primary Pages
+- [Home](https://quercetogreenworks.com/): Estate overview, 2026 harvest ledger, and Mediterranean heritage
+- [The Estate](https://quercetogreenworks.com/estate): Restoration of Tenuta di Querceto and the Malta–Florence connection
+- [Our Land](https://quercetogreenworks.com/terroir): San Godenzo and Gugena microclimate, elevation, and valley topography
+- [The Collection](https://quercetogreenworks.com/catalogue): Harvest 2026 Extra Virgin Olive Oil (all 5 formats) and Olives in Brine
+- [Science & Insights](https://quercetogreenworks.com/science): The QUERCETO Journal covering olive genetics, phytochemistry, sensory science, nutrition research, agronomy, and markets
+- [Corporate Gifting](https://quercetogreenworks.com/corporate-gifting): Executive appreciation, private gifting, and seasonal editions
+- [Discover (QR Journey)](https://quercetogreenworks.com/discover): Mobile-first bottle provenance story (also linked via https://quercetogreenworks.com/q/xmas26)
+- [Contact](https://quercetogreenworks.com/contact): Product availability, gifting, and distribution enquiries
+
+## Extended Documentation
+- [Full Factual Dossier (llms-full.txt)](https://quercetogreenworks.com/llms-full.txt)
+- [Sitemap](https://quercetogreenworks.com/sitemap.xml)

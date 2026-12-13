@@ -10,16 +10,43 @@ import {
   ArchImageReveal,
   GoldRuleReveal,
 } from "@/components/motion/MotionPrimitives";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { SITE_URL, buildBreadcrumbSchema, buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "The Estate",
   description:
-    "Tenuta di Querceto in the hills of San Godenzo, within the historic landscape of Gugena—a rural estate reawakened by a Mediterranean family.",
-};
+    "Tenuta di Querceto in the hills of San Godenzo, within the historic landscape of Gugena—a rural Tuscan estate reawakened by a Mediterranean family uniting Florence and Malta.",
+  path: "/estate",
+  image: "/images/estate-heritage.jpg",
+  imageAlt: "Historic olive grove at Tenuta di Querceto in San Godenzo, Tuscany",
+  keywords: [
+    "Tenuta di Querceto",
+    "San Godenzo estate",
+    "Gugena Florence",
+    "Malta Florence olive oil heritage",
+    "Tuscan olive grove restoration",
+  ],
+});
 
 export default function EstatePage() {
   return (
     <>
+      <JsonLd
+        data={[
+          buildBreadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "The Estate", path: "/estate" },
+          ]),
+          {
+            "@context": "https://schema.org",
+            "@type": "AboutPage",
+            name: "The Estate — Tenuta di Querceto",
+            url: `${SITE_URL}/estate`,
+            mainEntity: { "@id": `${SITE_URL}/#estate` },
+          },
+        ]}
+      />
       <PageHero
         overline="Tenuta di Querceto · San Godenzo, Firenze"
         title="A Rural Estate Reawakened"

@@ -3,6 +3,8 @@ import { MapPin, Building2, Mail } from "lucide-react";
 import { PageHero } from "@/components/ui/PageHero";
 import { EnquiryForm } from "@/components/forms/EnquiryForm";
 import { ScrollReveal } from "@/components/motion/MotionPrimitives";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { SITE_URL, buildBreadcrumbSchema, buildPageMetadata } from "@/lib/seo";
 
 const CONTACT_CATEGORIES = [
   "Product Availability",
@@ -12,15 +14,36 @@ const CONTACT_CATEGORIES = [
   "Other",
 ] as const;
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Contact QUERCETO",
   description:
-    "Begin a conversation with Querceto Greenworks S.S. regarding product availability, private and corporate gifting, distribution, or Tenuta di Querceto.",
-};
+    "Begin a conversation with Querceto Greenworks S.S. regarding product availability, private and corporate gifting, distribution partnerships, or Tenuta di Querceto.",
+  path: "/contact",
+  keywords: [
+    "contact Querceto Greenworks",
+    "olive oil distribution enquiries",
+    "corporate gifting enquiries Tuscany",
+  ],
+});
 
 export default function ContactPage() {
   return (
     <>
+      <JsonLd
+        data={[
+          buildBreadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Contact", path: "/contact" },
+          ]),
+          {
+            "@context": "https://schema.org",
+            "@type": "ContactPage",
+            name: "Contact QUERCETO — Querceto Greenworks S.S.",
+            url: `${SITE_URL}/contact`,
+            mainEntity: { "@id": `${SITE_URL}/#organization` },
+          },
+        ]}
+      />
       <PageHero
         overline="Contact QUERCETO"
         title="Begin a Conversation"

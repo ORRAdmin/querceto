@@ -10,16 +10,55 @@ import {
   StaggerGroup,
   StaggerItem,
 } from "@/components/motion/MotionPrimitives";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { SITE_URL, buildBreadcrumbSchema, buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Our Land",
   description:
-    "The landscape of Tenuta di Querceto in the municipality of San Godenzo, within the geographical area of Gugena, Tuscany.",
-};
+    "The landscape of Tenuta di Querceto in the municipality of San Godenzo, within the geographical area of Gugena, Province of Florence, Tuscany—2 hectares of historic olive grove and 10+ hectares of valley terrain.",
+  path: "/terroir",
+  image: "/images/tuscany-terroir.jpg",
+  imageAlt: "Wooded hills and olive groves of Gugena in San Godenzo, Tuscany",
+  keywords: [
+    "San Godenzo terroir",
+    "Gugena Tuscany",
+    "Florentine hills olive grove",
+    "Comano River valley Tuscany",
+  ],
+});
 
 export default function TerroirPage() {
   return (
     <>
+      <JsonLd
+        data={[
+          buildBreadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Our Land", path: "/terroir" },
+          ]),
+          {
+            "@context": "https://schema.org",
+            "@type": "Place",
+            name: "Tenuta di Querceto — Gugena, San Godenzo",
+            description:
+              "Historic agricultural landscape in Gugena, municipality of San Godenzo, Province of Florence, Tuscany, featuring ~2 hectares of historic olive grove (~200 trees) and 10+ hectares of west-south-west facing valley land.",
+            url: `${SITE_URL}/terroir`,
+            address: {
+              "@type": "PostalAddress",
+              streetAddress: "Località Gugena",
+              addressLocality: "San Godenzo",
+              addressRegion: "Firenze, Toscana",
+              addressCountry: "IT",
+            },
+            geo: {
+              "@type": "GeoCoordinates",
+              latitude: 43.9261,
+              longitude: 11.6194,
+            },
+          },
+        ]}
+      />
       <PageHero
         overline="The Landscape of Querceto · San Godenzo"
         title="Tuscany Beyond the Familiar"

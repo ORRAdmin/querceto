@@ -10,12 +10,43 @@ import {
   StaggerGroup,
   StaggerItem,
 } from "@/components/motion/MotionPrimitives";
+import { JsonLd } from "@/components/seo/JsonLd";
+import {
+  SITE_URL,
+  buildBreadcrumbSchema,
+  buildFaqSchema,
+  buildPageMetadata,
+} from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Science & Insights",
   description:
-    "Exploring olive genetics, phytochemistry, sensory science, Mediterranean nutrition research, agronomy, and international olive oil markets.",
-};
+    "The QUERCETO Journal—exploring olive genetics, phytochemistry, biophenols, free acidity, sensory science, Mediterranean nutrition research, agronomy, and international olive oil markets.",
+  path: "/science",
+  image: "/images/oil-pour-science.jpg",
+  imageAlt: "Extra virgin olive oil phytochemistry and sensory science at QUERCETO",
+  keywords: [
+    "olive oil phytochemistry",
+    "olive oil biophenols",
+    "extra virgin olive oil acidity",
+    "olive oil sensory panel",
+    "olive genetics biodiversity",
+    "Mediterranean nutrition research",
+  ],
+});
+
+const SCIENCE_FAQS = [
+  {
+    question: "Why do free acidity and biophenols matter in extra virgin olive oil?",
+    answer:
+      "Free acidity reflects fruit integrity, harvest timing, and extraction care—extra virgin olive oil must stay below 0.80% oleic acid, and QUERCETO 2026 measured 0.14%. Biophenols (309 mg/kg in QUERCETO 2026) are natural phenolic compounds linked to oxidative stability, bitterness, and pungency.",
+  },
+  {
+    question: "What are the positive sensory attributes evaluated by olive oil tasting panels?",
+    answer:
+      "Trained sensory panels evaluate fruitiness, bitterness, and pungency as recognised positive attributes of virgin olive oil while confirming the absence of sensory defects.",
+  },
+];
 
 const RESEARCH_THEMES = [
   {
@@ -69,6 +100,29 @@ const RESEARCH_THEMES = [
 export default function SciencePage() {
   return (
     <>
+      <JsonLd
+        data={[
+          buildBreadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Science & Insights", path: "/science" },
+          ]),
+          {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            name: "The QUERCETO Journal — Science & Insights",
+            url: `${SITE_URL}/science`,
+            description:
+              "Evidence-based exploration of olive genetics, olive oil chemistry, sensory science, Mediterranean nutrition research, agronomy, and olive oil markets.",
+            publisher: { "@id": `${SITE_URL}/#organization` },
+            about: RESEARCH_THEMES.map((t) => ({
+              "@type": "Thing",
+              name: t.title,
+              description: t.paragraphs.join(" "),
+            })),
+          },
+          buildFaqSchema(SCIENCE_FAQS),
+        ]}
+      />
       <PageHero
         overline="Exploring the Science Behind the Olive"
         title="Tradition, Investigation and Discovery"

@@ -12,10 +12,37 @@ import {
   StaggerGroup,
   StaggerItem,
 } from "@/components/motion/MotionPrimitives";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { buildFaqSchema } from "@/lib/seo";
+
+const HOME_FAQS = [
+  {
+    question: "What is QUERCETO and where is Tenuta di Querceto located?",
+    answer:
+      "QUERCETO is the extra virgin olive oil and agricultural estate brand of Tenuta di Querceto, operated by Querceto Greenworks S.S. The estate is located in Località Gugena, in the municipality of San Godenzo in the Florentine hills of Tuscany, Italy.",
+  },
+  {
+    question:
+      "What are the independent laboratory results for QUERCETO Harvest 2026 Extra Virgin Olive Oil?",
+    answer:
+      "Independent analysis of the 2026 harvest recorded 0.14% free acidity (well below the 0.80% EU extra virgin limit) and 309 mg/kg total biophenols, with a professional sensory panel classification of Extra Virgin, zero detected sensory defects, and positive fruitiness, bitterness, and pungency.",
+  },
+  {
+    question: "What is the Mediterranean heritage behind QUERCETO?",
+    answer:
+      "QUERCETO unites the Tuscan agricultural landscape and historic olive groves of Florence with the vision of a family with Maltese roots. Its gold emblem combines motifs inspired by Maltese and Florentine heraldic traditions.",
+  },
+  {
+    question: "What bottle sizes are available for QUERCETO Extra Virgin Olive Oil?",
+    answer:
+      "QUERCETO Harvest 2026 Extra Virgin Olive Oil is offered in five formats: 100 mL (Discovery Edition), 250 mL (Gift Edition), 500 mL (Signature Edition), 1 L, and 5 L, alongside traditional Olives in Brine.",
+  },
+];
 
 export default function HomePage() {
   return (
     <>
+      <JsonLd data={buildFaqSchema(HOME_FAQS)} />
       {/* HERO — Split-Screen Label-Immersed Nocturne & Arch-Framed Vista */}
       <section className="bg-nocturne-glow relative overflow-hidden border-b border-gold/25 pt-32 pb-16 sm:pt-40 sm:pb-24">
         <div className="mx-auto max-w-7xl px-6 sm:px-8 lg:px-10">

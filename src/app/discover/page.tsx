@@ -9,16 +9,42 @@ import {
   ArchImageReveal,
   GoldRuleReveal,
 } from "@/components/motion/MotionPrimitives";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { SITE_URL, buildBreadcrumbSchema, buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Discover QUERCETO — Tenuta di Querceto",
+export const metadata: Metadata = buildPageMetadata({
+  title: "Discover QUERCETO",
   description:
-    "Welcome to QUERCETO. Discover the story of Tenuta di Querceto in the Florentine hills of Tuscany, our historic olive grove, and the independently analysed 2026 harvest.",
-};
+    "Welcome to QUERCETO. Discover the provenance story behind your bottle from Tenuta di Querceto in the Florentine hills of Tuscany, our historic olive grove, and the independently analysed 2026 harvest.",
+  path: "/discover",
+  image: "/images/hero-estate.jpg",
+  imageAlt: "Tenuta di Querceto bottle provenance and estate story",
+  keywords: [
+    "QUERCETO bottle story",
+    "Tenuta di Querceto QR provenance",
+    "2026 harvest Tuscan olive oil",
+  ],
+});
 
 export default function DiscoverPage() {
   return (
     <div className="bg-nocturne text-ivory">
+      <JsonLd
+        data={[
+          buildBreadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Discover", path: "/discover" },
+          ]),
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            name: "Discover QUERCETO — From Our Estate to You",
+            url: `${SITE_URL}/discover`,
+            isPartOf: { "@id": `${SITE_URL}/#website` },
+            about: { "@id": `${SITE_URL}/#estate` },
+          },
+        ]}
+      />
       {/* 1. MOBILE-FIRST ARCH-LABEL HERO — Welcome to QUERCETO */}
       <section className="bg-nocturne-glow relative flex min-h-[90svh] flex-col justify-center overflow-hidden border-b border-gold/25 pt-28 pb-12 sm:pt-32 sm:pb-16">
         <Image

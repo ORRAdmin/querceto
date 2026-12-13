@@ -3,16 +3,46 @@ import { PageHero } from "@/components/ui/PageHero";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { EnquiryForm } from "@/components/forms/EnquiryForm";
 import { ScrollReveal } from "@/components/motion/MotionPrimitives";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { SITE_URL, buildBreadcrumbSchema, buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Corporate Gifting",
   description:
-    "A gift with Mediterranean character—QUERCETO extra virgin olive oil for personal gifts, executive appreciation, and business relationships.",
-};
+    "A gift with Mediterranean character—QUERCETO Harvest 2026 extra virgin olive oil in 100 mL, 250 mL, and 500 mL editions for executive appreciation, client gifts, and business relationships.",
+  path: "/corporate-gifting",
+  image: "/images/corporate-gifting.jpg",
+  imageAlt: "QUERCETO forest green gift presentation coffrets for corporate gifting",
+  keywords: [
+    "luxury olive oil corporate gifts",
+    "Tuscan olive oil executive gifting",
+    "QUERCETO gift edition",
+    "bespoke Italian food gifts",
+  ],
+});
 
 export default function CorporateGiftingPage() {
   return (
     <>
+      <JsonLd
+        data={[
+          buildBreadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Corporate Gifting", path: "/corporate-gifting" },
+          ]),
+          {
+            "@context": "https://schema.org",
+            "@type": "Service",
+            name: "QUERCETO Private & Corporate Gifting",
+            serviceType: "Luxury Olive Oil Corporate & Executive Gifting",
+            provider: { "@id": `${SITE_URL}/#organization` },
+            url: `${SITE_URL}/corporate-gifting`,
+            description:
+              "Tuscan extra virgin olive oil gift editions (100 mL Discovery Edition, 250 mL Gift Edition, 500 mL Signature Edition) for personal gifts, executive appreciation, and corporate relationships.",
+            areaServed: "Worldwide",
+          },
+        ]}
+      />
       <PageHero
         overline="The Art of Giving"
         title="A Gift with Mediterranean Character"

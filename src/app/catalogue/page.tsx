@@ -10,16 +10,140 @@ import {
   ArchImageReveal,
   GoldRuleReveal,
 } from "@/components/motion/MotionPrimitives";
+import { JsonLd } from "@/components/seo/JsonLd";
+import {
+  SITE_URL,
+  buildBreadcrumbSchema,
+  buildFaqSchema,
+  buildPageMetadata,
+} from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "The Collection",
   description:
-    "Discover the first agricultural expressions of QUERCETO—Harvest 2026 Extra Virgin Olive Oil in five formats alongside traditional Olives in Brine.",
+    "Discover the first agricultural expressions of QUERCETO—Harvest 2026 Extra Virgin Olive Oil (0.14% free acidity, 309 mg/kg biophenols) in five formats alongside traditional Olives in Brine.",
+  path: "/catalogue",
+  image: "/images/evoo-classico.jpg",
+  imageAlt: "QUERCETO Extra Virgin Olive Oil Harvest 2026 Collection",
+  keywords: [
+    "Harvest 2026 extra virgin olive oil",
+    "0.14% acidity olive oil",
+    "309 mg/kg biophenols",
+    "Tuscan olives in brine",
+    "olive oil bottle formats",
+  ],
+});
+
+const CATALOGUE_SCHEMA = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: "QUERCETO Harvest 2026 Collection",
+  url: `${SITE_URL}/catalogue`,
+  itemListElement: [
+    {
+      "@type": "ListItem",
+      position: 1,
+      item: {
+        "@type": "Product",
+        "@id": `${SITE_URL}/catalogue#olive-oil`,
+        name: "QUERCETO Extra Virgin Olive Oil — Harvest 2026",
+        description:
+          "Estate-grown Tuscan extra virgin olive oil from Tenuta di Querceto in San Godenzo, Florence. Independently analysed at 0.14% free acidity and 309 mg/kg total biophenols with zero sensory defects and positive fruitiness, bitterness, and pungency.",
+        image: `${SITE_URL}/images/evoo-classico.jpg`,
+        brand: {
+          "@type": "Brand",
+          name: "QUERCETO",
+        },
+        manufacturer: {
+          "@id": `${SITE_URL}/#organization`,
+        },
+        category: "Extra Virgin Olive Oil",
+        countryOfOrigin: {
+          "@type": "Country",
+          name: "Italy",
+        },
+        additionalProperty: [
+          {
+            "@type": "PropertyValue",
+            name: "Harvest Year",
+            value: "2026",
+          },
+          {
+            "@type": "PropertyValue",
+            name: "Free Acidity",
+            value: "0.14%",
+          },
+          {
+            "@type": "PropertyValue",
+            name: "Total Biophenols",
+            value: "309 mg/kg",
+          },
+          {
+            "@type": "PropertyValue",
+            name: "Sensory Panel Classification",
+            value: "Extra Virgin (zero detected defects)",
+          },
+          {
+            "@type": "PropertyValue",
+            name: "Available Formats",
+            value: "100 mL, 250 mL, 500 mL, 1 L, 5 L",
+          },
+        ],
+      },
+    },
+    {
+      "@type": "ListItem",
+      position: 2,
+      item: {
+        "@type": "Product",
+        "@id": `${SITE_URL}/catalogue#olives-in-brine`,
+        name: "QUERCETO Olives in Brine",
+        description:
+          "Traditional Mediterranean olives preserved in brine from Tenuta di Querceto in the Florentine hills of Tuscany.",
+        image: `${SITE_URL}/images/evoo-monocultivar.jpg`,
+        brand: {
+          "@type": "Brand",
+          name: "QUERCETO",
+        },
+        manufacturer: {
+          "@id": `${SITE_URL}/#organization`,
+        },
+        category: "Preserved Olives",
+        countryOfOrigin: {
+          "@type": "Country",
+          name: "Italy",
+        },
+      },
+    },
+  ],
 };
+
+const CATALOGUE_FAQS = [
+  {
+    question: "How is QUERCETO 2026 Extra Virgin Olive Oil quality verified?",
+    answer:
+      "QUERCETO Harvest 2026 Extra Virgin Olive Oil is independently analysed for both chemical parameters (0.14% free acidity, 309 mg/kg total biophenols) and sensory quality by a professional tasting panel, achieving Extra Virgin classification with zero detected defects.",
+  },
+  {
+    question: "Which bottle sizes are available in the QUERCETO collection?",
+    answer:
+      "The 2026 Extra Virgin Olive Oil is presented in five formats: 100 mL (Discovery Edition), 250 mL (Gift Edition), 500 mL (Signature Edition), 1 L, and 5 L.",
+  },
+];
 
 export default function CataloguePage() {
   return (
     <>
+      <JsonLd
+        data={[
+          buildBreadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "The Collection", path: "/catalogue" },
+          ]),
+          CATALOGUE_SCHEMA,
+          buildFaqSchema(CATALOGUE_FAQS),
+        ]}
+      />
       <PageHero
         overline="The QUERCETO Collection"
         title="Our First Agricultural Expressions"
