@@ -55,13 +55,13 @@ export function Header() {
       }`}
     >
       <div
-        className={`mx-auto flex max-w-[1440px] items-center justify-between gap-6 px-6 transition-all duration-300 sm:px-10 xl:grid xl:grid-cols-[1fr_auto_1fr] xl:gap-7 xl:px-8 2xl:gap-10 2xl:px-12 ${
+        className={`mx-auto flex max-w-7xl items-center justify-between gap-6 px-6 transition-all duration-300 sm:px-8 lg:px-10 xl:grid xl:grid-cols-[1fr_auto_1fr] xl:gap-8 ${
           scrolled ? "h-20" : "h-24"
         }`}
       >
         {/* Left Symmetrical Nav (Desktop xl+) */}
         <nav
-          className="hidden min-w-0 items-center justify-end gap-5 2xl:gap-8 xl:flex"
+          className="hidden min-w-0 items-center justify-between xl:flex"
           aria-label="Primary navigation left"
         >
           {LEFT_LINKS.map((link) => {
@@ -100,9 +100,9 @@ export function Header() {
         </Link>
 
         {/* Right Symmetrical Nav + Language + CTA (Desktop xl+) */}
-        <div className="hidden min-w-0 items-center justify-between gap-4 2xl:gap-6 xl:flex">
+        <div className="hidden min-w-0 items-center justify-between gap-4 xl:flex">
           <nav
-            className="flex items-center gap-4 2xl:gap-6"
+            className="flex items-center gap-5"
             aria-label="Primary navigation right"
           >
             {RIGHT_LINKS.map((link) => {
