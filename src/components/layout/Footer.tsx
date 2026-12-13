@@ -1,6 +1,6 @@
 import React from "react";
 import Link from "next/link";
-import { QuercetoCrest } from "@/components/QuercetoCrest";
+import { QuercetoLogo } from "@/components/QuercetoCrest";
 import { SUPPORTED_LOCALES } from "@/i18n/config";
 
 export function Footer() {
@@ -9,14 +9,8 @@ export function Footer() {
       <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-10">
         {/* Centered Aristocratic Footer Crest Header */}
         <div className="text-center">
-          <QuercetoCrest className="mx-auto h-16 w-16" />
-          <p className="mt-4 font-display text-2xl tracking-[0.28em] text-ivory">
-            QUERCETO
-          </p>
-          <p className="mt-1 font-serif text-base italic tracking-[0.08em] text-gold-light">
-            Tenuta di Querceto
-          </p>
-          <p className="mt-4 text-[11px] font-medium uppercase tracking-[0.26em] text-gold/90">
+          <QuercetoLogo className="mx-auto h-32 w-auto sm:h-36" />
+          <p className="mt-5 text-[11px] font-medium uppercase tracking-[0.26em] text-gold/90">
             San Godenzo · Firenze · Toscana · Italia
           </p>
           <p className="mt-2 text-sm text-ivory/65">

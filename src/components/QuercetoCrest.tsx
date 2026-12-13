@@ -6,7 +6,7 @@ interface QuercetoCrestProps {
 }
 
 /**
- * Official QUERCETO Maltese–Florentine metallic gold emblem extracted from the label.
+ * Official QUERCETO Maltese–Florentine metallic gold emblem.
  */
 export function QuercetoCrest({ className = "h-12 w-12" }: QuercetoCrestProps) {
   return (
@@ -19,5 +19,29 @@ export function QuercetoCrest({ className = "h-12 w-12" }: QuercetoCrestProps) {
         className="object-contain drop-shadow-[0_2px_6px_rgba(0,0,0,0.45)]"
       />
     </span>
+  );
+}
+
+interface QuercetoLogoProps {
+  className?: string;
+  priority?: boolean;
+}
+
+/**
+ * Full official QUERCETO — Tenuta di Querceto brand lockup logo.
+ */
+export function QuercetoLogo({
+  className = "h-20 w-auto",
+  priority = false,
+}: QuercetoLogoProps) {
+  return (
+    <Image
+      src="/images/querceto-logo.png"
+      alt="QUERCETO — Tenuta di Querceto"
+      width={788}
+      height={664}
+      priority={priority}
+      className={`object-contain drop-shadow-[0_2px_8px_rgba(0,0,0,0.5)] ${className}`}
+    />
   );
 }

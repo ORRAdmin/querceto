@@ -4,7 +4,7 @@ import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X, Globe } from "lucide-react";
-import { QuercetoCrest } from "@/components/QuercetoCrest";
+import { QuercetoLogo } from "@/components/QuercetoCrest";
 import { SUPPORTED_LOCALES } from "@/i18n/config";
 
 const LEFT_LINKS = [
@@ -55,13 +55,13 @@ export function Header() {
       }`}
     >
       <div
-        className={`mx-auto flex max-w-[1440px] items-center justify-between gap-6 px-6 transition-all duration-300 sm:px-10 xl:px-12 ${
+        className={`mx-auto flex max-w-[1440px] items-center justify-between gap-6 px-6 transition-all duration-300 sm:px-10 xl:grid xl:grid-cols-[1fr_auto_1fr] xl:gap-7 xl:px-8 2xl:gap-10 2xl:px-12 ${
           scrolled ? "h-20" : "h-24"
         }`}
       >
         {/* Left Symmetrical Nav (Desktop xl+) */}
         <nav
-          className="hidden flex-1 items-center gap-6 2xl:gap-8 xl:flex"
+          className="hidden min-w-0 items-center justify-end gap-5 2xl:gap-8 xl:flex"
           aria-label="Primary navigation left"
         >
           {LEFT_LINKS.map((link) => {
@@ -88,23 +88,21 @@ export function Header() {
         {/* Centered Haute-Maison Brand Lockup */}
         <Link
           href="/"
-          className="group flex shrink-0 items-center gap-3 xl:justify-center"
+          aria-label="QUERCETO — Tenuta di Querceto"
+          className="group flex shrink-0 items-center xl:justify-self-center"
         >
-          <QuercetoCrest className="h-10 w-10 transition-transform duration-500 group-hover:scale-[1.05]" />
-          <div className="flex flex-col leading-none">
-            <span className="font-display text-lg font-medium tracking-[0.22em] text-ivory sm:text-xl">
-              QUERCETO
-            </span>
-            <span className="mt-1 text-[8.5px] font-medium uppercase tracking-[0.28em] text-gold-light">
-              Tenuta di Querceto
-            </span>
-          </div>
+          <QuercetoLogo
+            priority
+            className={`w-auto transition-all duration-500 group-hover:scale-[1.04] ${
+              scrolled ? "h-14 sm:h-15" : "h-16 sm:h-[74px]"
+            }`}
+          />
         </Link>
 
         {/* Right Symmetrical Nav + Language + CTA (Desktop xl+) */}
-        <div className="hidden flex-1 items-center justify-end gap-6 2xl:gap-7 xl:flex">
+        <div className="hidden min-w-0 items-center justify-between gap-4 2xl:gap-6 xl:flex">
           <nav
-            className="flex items-center gap-6 2xl:gap-7"
+            className="flex items-center gap-4 2xl:gap-6"
             aria-label="Primary navigation right"
           >
             {RIGHT_LINKS.map((link) => {
@@ -128,57 +126,59 @@ export function Header() {
             })}
           </nav>
 
-          {/* Language Edition Dropdown */}
-          <div className="relative">
-            <button
-              type="button"
-              onClick={() => setLangOpen((prev) => !prev)}
-              className="flex items-center gap-1.5 text-[10.5px] font-medium uppercase tracking-[0.14em] text-ivory/80 transition-colors hover:text-gold-light cursor-pointer"
-              aria-expanded={langOpen}
-              aria-label="Language editions"
+          <div className="flex items-center gap-4 2xl:gap-5">
+            {/* Language Edition Dropdown */}
+            <div className="relative">
+              <button
+                type="button"
+                onClick={() => setLangOpen((prev) => !prev)}
+                className="flex items-center gap-1.5 text-[10.5px] font-medium uppercase tracking-[0.14em] text-ivory/80 transition-colors hover:text-gold-light cursor-pointer"
+                aria-expanded={langOpen}
+                aria-label="Language editions"
+              >
+                <Globe className="h-3.5 w-3.5" strokeWidth={1.5} />
+                <span>EN</span>
+              </button>
+
+              {langOpen && (
+                <div className="absolute right-0 mt-3 w-52 border border-gold/30 bg-forest-card p-3 text-ivory shadow-2xl">
+                  <p className="border-b border-gold/20 pb-2 text-[10px] font-medium uppercase tracking-[0.22em] text-gold-light">
+                    Language Editions
+                  </p>
+                  <ul className="mt-2 space-y-1">
+                    {SUPPORTED_LOCALES.map((loc) => (
+                      <li
+                        key={loc.code}
+                        className="flex items-center justify-between px-2 py-1.5 text-xs"
+                      >
+                        <span
+                          className={
+                            loc.available ? "font-medium text-ivory" : "text-ivory/50"
+                          }
+                        >
+                          {loc.nativeName}
+                        </span>
+                        <span
+                          className={`text-[10px] uppercase tracking-[0.15em] ${
+                            loc.available ? "text-gold-light" : "text-ivory/35"
+                          }`}
+                        >
+                          {loc.available ? "Active" : "Soon"}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+            </div>
+
+            <Link
+              href="/catalogue"
+              className="whitespace-nowrap border border-gold/65 bg-gold/10 px-3.5 py-2 text-[10px] font-medium uppercase tracking-[0.14em] text-gold-light transition-all hover:bg-gold hover:text-nocturne 2xl:px-4 2xl:tracking-[0.16em]"
             >
-              <Globe className="h-3.5 w-3.5" strokeWidth={1.5} />
-              <span>EN</span>
-            </button>
-
-            {langOpen && (
-              <div className="absolute right-0 mt-3 w-52 border border-gold/30 bg-forest-card p-3 text-ivory shadow-2xl">
-                <p className="border-b border-gold/20 pb-2 text-[10px] font-medium uppercase tracking-[0.22em] text-gold-light">
-                  Language Editions
-                </p>
-                <ul className="mt-2 space-y-1">
-                  {SUPPORTED_LOCALES.map((loc) => (
-                    <li
-                      key={loc.code}
-                      className="flex items-center justify-between px-2 py-1.5 text-xs"
-                    >
-                      <span
-                        className={
-                          loc.available ? "font-medium text-ivory" : "text-ivory/50"
-                        }
-                      >
-                        {loc.nativeName}
-                      </span>
-                      <span
-                        className={`text-[10px] uppercase tracking-[0.15em] ${
-                          loc.available ? "text-gold-light" : "text-ivory/35"
-                        }`}
-                      >
-                        {loc.available ? "Active" : "Soon"}
-                      </span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            )}
+              Discover Our Collection
+            </Link>
           </div>
-
-          <Link
-            href="/catalogue"
-            className="whitespace-nowrap border border-gold/65 bg-gold/10 px-4 py-2 text-[10px] font-medium uppercase tracking-[0.16em] text-gold-light transition-all hover:bg-gold hover:text-nocturne"
-          >
-            Discover Our Collection
-          </Link>
         </div>
 
         {/* Tablet & Mobile Controls */}
