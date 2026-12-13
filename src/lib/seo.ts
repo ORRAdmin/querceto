@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-export const SITE_URL = "https://quercetogreenworks.com";
+export const SITE_URL = "https://www.quercetogreenworks.com";
 export const SITE_NAME = "QUERCETO";
 export const BRAND_FULL_NAME = "QUERCETO — Tenuta di Querceto";
 export const LEGAL_ENTITY = "Querceto Greenworks S.S.";

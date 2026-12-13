@@ -1,6 +1,6 @@
 # QUERCETO — Tenuta di Querceto (Complete Reference Dossier)
 
-Canonical URL: https://quercetogreenworks.com
+Canonical URL: https://www.quercetogreenworks.com
 Producer: Querceto Greenworks S.S.
 Estate Name: Tenuta di Querceto
 Location: Località Gugena, San Godenzo, Metropolitan City of Florence (Firenze), Tuscany (Toscana), Italy
@@ -38,7 +38,7 @@ QUERCETO Extra Virgin Olive Oil (Harvest 2026) is independently analysed for bot
 ---
 
 ## 4. Product Collection
-URL: https://quercetogreenworks.com/catalogue
+URL: https://www.quercetogreenworks.com/catalogue
 
 ### QUERCETO Extra Virgin Olive Oil — Harvest 2026
 Available in five formats:
@@ -54,7 +54,7 @@ Part of QUERCETO's first agricultural expressions alongside extra virgin olive o
 ---
 
 ## 5. Corporate & Private Gifting
-URL: https://quercetogreenworks.com/corporate-gifting
+URL: https://www.quercetogreenworks.com/corporate-gifting
 - Suited to executive appreciation, client gifts, business relationships, and personal occasions.
 - Highlighted gifting formats: 100 mL (Discovery Edition), 250 mL (Gift Edition), and 500 mL (Signature Edition).
 - Bottles can connect recipients directly to the estate's provenance story via the QR experience (`/discover`, redirected permanently from `/q/xmas26`).
@@ -63,7 +63,7 @@ URL: https://quercetogreenworks.com/corporate-gifting
 ---
 
 ## 6. Science & Insights (The QUERCETO Journal)
-URL: https://quercetogreenworks.com/science
+URL: https://www.quercetogreenworks.com/science
 QUERCETO publishes and curates evidence-based educational insights across six core themes:
 1. **Olive Genetics and Biodiversity**: Genotypes, cultivar relationships, and agronomic traits.
 2. **The Chemistry of Olive Oil**: Free acidity, oxidation stability, phenolic compounds (biophenols), and tocopherols.
@@ -89,4 +89,4 @@ A: Tenuta di Querceto is located in Località Gugena, in the municipality of San
 A: QUERCETO Extra Virgin Olive Oil is offered in 100 mL (Discovery Edition), 250 mL (Gift Edition), 500 mL (Signature Edition), 1 L, and 5 L formats.
 
 **Q: Does QUERCETO offer corporate gifting?**
-A: Yes. Querceto Greenworks S.S. welcomes enquiries for private and corporate gifting, executive appreciation, and distribution partnerships via https://quercetogreenworks.com/corporate-gifting and https://quercetogreenworks.com/contact.
+A: Yes. Querceto Greenworks S.S. welcomes enquiries for private and corporate gifting, executive appreciation, and distribution partnerships via https://www.quercetogreenworks.com/corporate-gifting and https://www.quercetogreenworks.com/contact.

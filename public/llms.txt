@@ -16,15 +16,15 @@
 - **Additional Products**: Traditional Olives in Brine
 
 ## Primary Pages
-- [Home](https://quercetogreenworks.com/): Estate overview, 2026 harvest ledger, and Mediterranean heritage
-- [The Estate](https://quercetogreenworks.com/estate): Restoration of Tenuta di Querceto and the Malta–Florence connection
-- [Our Land](https://quercetogreenworks.com/terroir): San Godenzo and Gugena microclimate, elevation, and valley topography
-- [The Collection](https://quercetogreenworks.com/catalogue): Harvest 2026 Extra Virgin Olive Oil (all 5 formats) and Olives in Brine
-- [Science & Insights](https://quercetogreenworks.com/science): The QUERCETO Journal covering olive genetics, phytochemistry, sensory science, nutrition research, agronomy, and markets
-- [Corporate Gifting](https://quercetogreenworks.com/corporate-gifting): Executive appreciation, private gifting, and seasonal editions
-- [Discover (QR Journey)](https://quercetogreenworks.com/discover): Mobile-first bottle provenance story (also linked via https://quercetogreenworks.com/q/xmas26)
-- [Contact](https://quercetogreenworks.com/contact): Product availability, gifting, and distribution enquiries
+- [Home](https://www.quercetogreenworks.com/): Estate overview, 2026 harvest ledger, and Mediterranean heritage
+- [The Estate](https://www.quercetogreenworks.com/estate): Restoration of Tenuta di Querceto and the Malta–Florence connection
+- [Our Land](https://www.quercetogreenworks.com/terroir): San Godenzo and Gugena microclimate, elevation, and valley topography
+- [The Collection](https://www.quercetogreenworks.com/catalogue): Harvest 2026 Extra Virgin Olive Oil (all 5 formats) and Olives in Brine
+- [Science & Insights](https://www.quercetogreenworks.com/science): The QUERCETO Journal covering olive genetics, phytochemistry, sensory science, nutrition research, agronomy, and markets
+- [Corporate Gifting](https://www.quercetogreenworks.com/corporate-gifting): Executive appreciation, private gifting, and seasonal editions
+- [Discover (QR Journey)](https://www.quercetogreenworks.com/discover): Mobile-first bottle provenance story (also linked via https://www.quercetogreenworks.com/q/xmas26)
+- [Contact](https://www.quercetogreenworks.com/contact): Product availability, gifting, and distribution enquiries
 
 ## Extended Documentation
-- [Full Factual Dossier (llms-full.txt)](https://quercetogreenworks.com/llms-full.txt)
-- [Sitemap](https://quercetogreenworks.com/sitemap.xml)
+- [Full Factual Dossier (llms-full.txt)](https://www.quercetogreenworks.com/llms-full.txt)
+- [Sitemap](https://www.quercetogreenworks.com/sitemap.xml)
