@@ -23,8 +23,8 @@ export const metadata: Metadata = buildPageMetadata({
   description:
     "Discover the first agricultural expressions of QUERCETO—Harvest 2026 Extra Virgin Olive Oil (0.14% free acidity, 309 mg/kg biophenols) in five formats alongside traditional Olives in Brine.",
   path: "/catalogue",
-  image: "/images/evoo-classico.jpg",
-  imageAlt: "QUERCETO Extra Virgin Olive Oil Harvest 2026 Collection",
+  image: "/images/querceto-evoo-2026.jpg",
+  imageAlt: "QUERCETO Extra Virgin Olive Oil Harvest 2026 Presentation Box",
   keywords: [
     "Harvest 2026 extra virgin olive oil",
     "0.14% acidity olive oil",
@@ -49,7 +49,7 @@ const CATALOGUE_SCHEMA = {
         name: "QUERCETO Extra Virgin Olive Oil — Harvest 2026",
         description:
           "Estate-grown Tuscan extra virgin olive oil from Tenuta di Querceto in San Godenzo, Florence. Independently analysed at 0.14% free acidity and 309 mg/kg total biophenols with zero sensory defects and positive fruitiness, bitterness, and pungency.",
-        image: `${SITE_URL}/images/evoo-classico.jpg`,
+        image: `${SITE_URL}/images/querceto-evoo-2026.jpg`,
         brand: {
           "@type": "Brand",
           name: "QUERCETO",
@@ -100,7 +100,7 @@ const CATALOGUE_SCHEMA = {
         name: "QUERCETO Olives in Brine",
         description:
           "Traditional Mediterranean olives preserved in brine from Tenuta di Querceto in the Florentine hills of Tuscany.",
-        image: `${SITE_URL}/images/evoo-monocultivar.jpg`,
+        image: `${SITE_URL}/images/querceto-olives-brine.jpg`,
         brand: {
           "@type": "Brand",
           name: "QUERCETO",
@@ -156,17 +156,17 @@ export default function CataloguePage() {
           <div className="grid items-start gap-14 lg:grid-cols-12">
             <div className="lg:col-span-5">
               <ArchImageReveal>
-                <div className="rounded-t-[210px] border border-gold-deep/40 p-2">
-                  <div className="relative aspect-[3/4] overflow-hidden rounded-t-[202px] bg-parchment-deep">
+                <div className="border border-gold-deep/40 p-2">
+                  <div className="relative aspect-[9/10] overflow-hidden bg-parchment-deep">
                     <Image
-                      src="/images/evoo-classico.jpg"
-                      alt="QUERCETO Extra Virgin Olive Oil Harvest 2026"
+                      src="/images/querceto-evoo-2026.jpg"
+                      alt="QUERCETO Extra Virgin Olive Oil Harvest 2026 in presentation box"
                       fill
                       priority
                       sizes="(max-width: 1024px) 100vw, 42vw"
-                      className="object-cover"
+                      className="object-cover object-center"
                     />
-                    <span className="absolute bottom-5 left-1/2 -translate-x-1/2 bg-nocturne/90 px-4 py-1.5 text-[10px] font-medium uppercase tracking-[0.24em] text-gold-light ring-1 ring-gold/45">
+                    <span className="absolute bottom-4 left-1/2 -translate-x-1/2 bg-nocturne/90 px-4 py-1.5 text-[10px] font-medium uppercase tracking-[0.24em] text-gold-light ring-1 ring-gold/45">
                       Harvest 2026
                     </span>
                   </div>
@@ -300,13 +300,13 @@ export default function CataloguePage() {
             </div>
 
             <div className="lg:col-span-6">
-              <ArchImageReveal className="gold-frame relative aspect-[4/3] overflow-hidden border border-gold/35">
+              <ArchImageReveal className="gold-frame relative mx-auto aspect-[9/10] max-w-md overflow-hidden border border-gold/35">
                 <Image
-                  src="/images/tuscany-terroir.jpg"
-                  alt="Freshly harvested Tuscan olives at Tenuta di Querceto"
+                  src="/images/querceto-olives-brine.jpg"
+                  alt="QUERCETO Olive Verdi in Salamoia — Olives in Brine"
                   fill
-                  sizes="(max-width: 1024px) 100vw, 50vw"
-                  className="object-cover"
+                  sizes="(max-width: 1024px) 100vw, 45vw"
+                  className="object-cover object-center"
                 />
               </ArchImageReveal>
             </div>
