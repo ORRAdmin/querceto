@@ -54,7 +54,7 @@ export function Header() {
         }`}
     >
       <div
-        className={`mx-auto flex max-w-7xl items-center justify-between gap-6 px-6 transition-all duration-300 sm:px-8 lg:px-10 xl:grid xl:grid-cols-[1fr_auto_1fr] xl:gap-6 ${scrolled ? "h-20" : "h-24"
+        className={`mx-auto flex max-w-[1380px] items-center justify-between gap-6 px-6 transition-all duration-300 sm:px-8 lg:px-10 xl:grid xl:grid-cols-[1fr_auto_1fr] xl:gap-8 ${scrolled ? "h-20" : "h-24"
           }`}
       >
         {/* Left Symmetrical Nav (Desktop xl+) */}
@@ -96,9 +96,9 @@ export function Header() {
         </Link>
 
         {/* Right Symmetrical Nav + Language + CTA (Desktop xl+) */}
-        <div className="hidden min-w-0 items-center justify-between gap-4 xl:flex">
+        <div className="hidden min-w-0 items-center justify-between gap-5 xl:flex">
           <nav
-            className="contents gap-5"
+            className="contents"
             aria-label="Primary navigation right"
           >
             {RIGHT_LINKS.map((link) => {
@@ -167,7 +167,7 @@ export function Header() {
 
           <Link
             href="/catalogue"
-            className="whitespace-nowrap border border-gold/65 bg-gold/10 px-3 py-1.5 text-[9.5px] font-medium uppercase tracking-[0.11em] text-gold-light transition-all hover:bg-gold hover:text-nocturne"
+            className="whitespace-nowrap border border-gold/65 bg-gold/10 px-4 py-2.5 text-[9.5px] font-medium uppercase tracking-[0.11em] text-gold-light transition-all hover:bg-gold hover:text-nocturne"
           >
             Discover Our Collection
           </Link>
@@ -177,7 +177,7 @@ export function Header() {
         <div className="flex items-center gap-4 xl:hidden">
           <Link
             href="/catalogue"
-            className="hidden whitespace-nowrap border border-gold/65 px-4 py-2 text-[10px] font-medium uppercase tracking-[0.14em] text-gold-light transition-colors hover:bg-gold hover:text-nocturne sm:inline-block"
+            className="hidden whitespace-nowrap border border-gold/65 px-4 py-2.5 text-[10px] font-medium uppercase tracking-[0.14em] text-gold-light transition-colors hover:bg-gold hover:text-nocturne sm:inline-block"
           >
             Discover Our Collection
           </Link>

@@ -156,7 +156,7 @@ export function EstateMediaGallery() {
       id="estate-gallery"
       className="bg-parchment border-y border-gold-deep/25 py-24 text-ink sm:py-32"
     >
-      <div className="mx-auto max-w-7xl px-6 sm:px-8 lg:px-10">
+      <div className="mx-auto max-w-[1380px] px-6 sm:px-8 lg:px-10">
         {/* Header + Filter Controls */}
         <div className="flex flex-col items-start justify-between gap-8 md:flex-row md:items-end">
           <SectionHeading

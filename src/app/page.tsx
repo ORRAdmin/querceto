@@ -46,7 +46,7 @@ export default function HomePage() {
       <JsonLd data={buildFaqSchema(HOME_FAQS)} />
       {/* HERO — Split-Screen Label-Immersed Nocturne & Arch-Framed Vista */}
       <section className="bg-nocturne-glow relative overflow-hidden border-b border-gold/25 pt-32 pb-16 sm:pt-40 sm:pb-24">
-        <div className="mx-auto max-w-7xl px-6 sm:px-8 lg:px-10">
+        <div className="mx-auto max-w-[1380px] px-6 sm:px-8 lg:px-10">
           <div className="grid items-center gap-12 lg:grid-cols-12">
             {/* Left Monumental Typography */}
             <div className="lg:col-span-7">
@@ -130,7 +130,7 @@ export default function HomePage() {
 
       {/* 01. A FAMILY VISION — Warm Tuscan Parchment Interlude */}
       <section className="bg-parchment py-24 text-ink sm:py-32">
-        <div className="mx-auto max-w-7xl px-6 sm:px-8 lg:px-10">
+        <div className="mx-auto max-w-[1380px] px-6 sm:px-8 lg:px-10">
           <div className="grid items-center gap-14 lg:grid-cols-12">
             <div className="lg:col-span-5">
               <ArchImageReveal>
@@ -224,7 +224,7 @@ export default function HomePage() {
 
       {/* 03. THE COLLECTION — Arch-Topped Nocturne Gallery */}
       <section className="bg-forest py-24 sm:py-32">
-        <div className="mx-auto max-w-7xl px-6 sm:px-8 lg:px-10">
+        <div className="mx-auto max-w-[1380px] px-6 sm:px-8 lg:px-10">
           <div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-end">
             <SectionHeading
               theme="dark"
@@ -318,7 +318,7 @@ export default function HomePage() {
 
       {/* 04. QUALITY, MEASURED — Warm Parchment Analytical Spread */}
       <section className="bg-parchment py-24 text-ink sm:py-32">
-        <div className="mx-auto max-w-7xl px-6 sm:px-8 lg:px-10">
+        <div className="mx-auto max-w-[1380px] px-6 sm:px-8 lg:px-10">
           <div className="grid items-center gap-14 lg:grid-cols-12">
             <div className="lg:col-span-7">
               <SectionHeading
@@ -396,7 +396,7 @@ export default function HomePage() {
 
       {/* 05. PRESERVING THE PAST. CULTIVATING THE FUTURE. */}
       <section className="bg-nocturne py-24 sm:py-32">
-        <div className="mx-auto max-w-7xl px-6 sm:px-8 lg:px-10">
+        <div className="mx-auto max-w-[1380px] px-6 sm:px-8 lg:px-10">
           <div className="grid items-center gap-12 lg:grid-cols-12">
             <div className="lg:col-span-6">
               <ArchImageReveal className="gold-frame relative aspect-[16/10] overflow-hidden border border-gold/35">
@@ -488,7 +488,7 @@ export default function HomePage() {
 
       {/* 07. THE ART OF GIVING — Warm Parchment Showcase */}
       <section className="bg-parchment py-24 text-ink sm:py-32">
-        <div className="mx-auto max-w-7xl px-6 sm:px-8 lg:px-10">
+        <div className="mx-auto max-w-[1380px] px-6 sm:px-8 lg:px-10">
           <div className="grid items-center gap-12 lg:grid-cols-12">
             <div className="order-2 lg:order-1 lg:col-span-5">
               <SectionHeading
