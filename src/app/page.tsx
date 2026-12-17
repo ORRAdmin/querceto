@@ -13,6 +13,7 @@ import {
   StaggerItem,
 } from "@/components/motion/MotionPrimitives";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { EstateMediaGallery } from "@/components/home/EstateMediaGallery";
 import { buildFaqSchema } from "@/lib/seo";
 
 const HOME_FAQS = [
@@ -87,8 +88,8 @@ export default function HomePage() {
                 <div className="rounded-t-[240px] border border-gold/55 p-2.5 shadow-[0_30px_70px_rgba(0,0,0,0.55)]">
                   <div className="relative aspect-[4/5] overflow-hidden rounded-t-[228px] border border-gold/25 bg-forest">
                     <Image
-                      src="/images/hero-estate.jpg"
-                      alt="Tenuta di Querceto in the Florentine hills of Tuscany"
+                      src="https://res.cloudinary.com/depeqzb6z/image/upload/v1797448658/61ad4008-dae4-4aab-9b11-24dec9b7d144_n3abat.jpg"
+                      alt="Historic olive tree at sunset at Tenuta di Querceto in the Florentine hills of Tuscany"
                       fill
                       priority
                       sizes="(max-width: 1024px) 100vw, 40vw"
@@ -136,8 +137,8 @@ export default function HomePage() {
                 <div className="rounded-t-[200px] border border-gold-deep/35 p-2">
                   <div className="relative aspect-[4/5] overflow-hidden rounded-t-[192px] bg-parchment-deep">
                     <Image
-                      src="/images/estate-heritage.jpg"
-                      alt="Stone courtyard and olive hills at Tenuta di Querceto"
+                      src="https://res.cloudinary.com/depeqzb6z/image/upload/v1797448660/3190714f-8ba9-4163-84e3-10dee138130c_a3iw4e.jpg"
+                      alt="Hand-harvesting the historic olive trees at Tenuta di Querceto in San Godenzo"
                       fill
                       sizes="(max-width: 1024px) 100vw, 42vw"
                       className="object-cover"
@@ -256,7 +257,7 @@ export default function HomePage() {
                 badge: "Harvest 2026",
                 meta: "100 mL · 250 mL · 500 mL · 1 L · 5 L",
                 copy: "Independently analysed 2026 harvest recording 0.14% free acidity and 309 mg/kg total biophenols, with zero sensory defects.",
-                image: "/images/evoo-classico.jpg",
+                image: "/images/querceto-evoo-2026.jpg",
                 href: "/catalogue#olive-oil",
               },
               {
@@ -264,7 +265,7 @@ export default function HomePage() {
                 badge: "Developing Collection",
                 meta: "Classic & Spicy Preparations",
                 copy: "Two traditional Mediterranean brine preparations centred on the character of the olive—specifications currently being finalised.",
-                image: "/images/evoo-monocultivar.jpg",
+                image: "/images/querceto-olives-brine.jpg",
                 href: "/catalogue#olives-in-brine",
               },
               {
@@ -380,8 +381,8 @@ export default function HomePage() {
               <ArchImageReveal className="border border-gold-deep/35 p-2">
                 <div className="relative aspect-[3/4] overflow-hidden bg-forest">
                   <Image
-                    src="/images/oil-pour-science.jpg"
-                    alt="QUERCETO 2026 extra virgin olive oil pouring into a crystal glass"
+                    src="https://res.cloudinary.com/depeqzb6z/image/upload/v1797448657/3cf79eff-525e-4593-8f7b-ecf5dfdf985a_c0oucu.jpg"
+                    alt="Freshly cold-extracted emerald green 2026 QUERCETO extra virgin olive oil pouring at the mill"
                     fill
                     sizes="(max-width: 1024px) 100vw, 42vw"
                     className="object-cover"
@@ -400,8 +401,8 @@ export default function HomePage() {
             <div className="lg:col-span-6">
               <ArchImageReveal className="gold-frame relative aspect-[16/10] overflow-hidden border border-gold/35">
                 <Image
-                  src="/images/tuscany-terroir.jpg"
-                  alt="Historic Tuscan olive trees in the hills of San Godenzo"
+                  src="https://res.cloudinary.com/depeqzb6z/image/upload/v1797448659/63560f77-380f-4631-814b-637f37d2eed6_zjz5it.jpg"
+                  alt="Golden hour panorama over the olive groves and Florentine hills of San Godenzo"
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
                   className="object-cover"
@@ -444,6 +445,9 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* 05.5. ESTATE FILMS & PHOTOGRAPHY — Warm Parchment Gallery */}
+      <EstateMediaGallery />
 
       {/* 06. SCIENCE & DISCOVERY */}
       <section className="border-y border-gold/20 bg-forest py-24 sm:py-28">
