@@ -11,8 +11,8 @@ export const metadata: Metadata = buildPageMetadata({
   description:
     "A gift with Mediterranean character—QUERCETO Harvest 2026 extra virgin olive oil in 100 mL, 250 mL, and 500 mL editions for executive appreciation, client gifts, and business relationships.",
   path: "/corporate-gifting",
-  image: "/images/corporate-gifting.jpg",
-  imageAlt: "QUERCETO forest green gift presentation coffrets for corporate gifting",
+  image: "/images/querceto-evoo-2026.jpg",
+  imageAlt: "QUERCETO forest green satin-lined gift presentation box for corporate gifting",
   keywords: [
     "luxury olive oil corporate gifts",
     "Tuscan olive oil executive gifting",
@@ -47,8 +47,8 @@ export default function CorporateGiftingPage() {
         overline="The Art of Giving"
         title="A Gift with Mediterranean Character"
         description="Some gifts express more than appreciation. They communicate thoughtfulness, provenance and a connection to the people who created them. QUERCETO brings together a family restoration story, the agricultural heritage of Tuscany and the tradition of sharing Mediterranean food."
-        image="/images/corporate-gifting.jpg"
-        imageAlt="QUERCETO forest green gift presentation coffrets"
+        image="/images/querceto-evoo-2026.jpg"
+        imageAlt="QUERCETO forest green satin-lined gift presentation box with Extra Virgin Olive Oil"
       />
 
       {/* Editorial Story (Parchment) */}

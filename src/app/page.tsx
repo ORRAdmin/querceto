@@ -520,14 +520,14 @@ export default function HomePage() {
             </div>
 
             <div className="order-1 lg:order-2 lg:col-span-7">
-              <ArchImageReveal className="border border-gold-deep/35 p-2">
-                <div className="relative aspect-[16/10] overflow-hidden">
+              <ArchImageReveal className="mx-auto max-w-md border border-gold-deep/35 p-2">
+                <div className="relative aspect-[9/10] overflow-hidden bg-forest">
                   <Image
-                    src="/images/corporate-gifting.jpg"
-                    alt="QUERCETO forest green gift presentation coffrets"
+                    src="/images/querceto-evoo-2026.jpg"
+                    alt="QUERCETO forest green satin-lined gift presentation box with 1L Extra Virgin Olive Oil"
                     fill
-                    sizes="(max-width: 1024px) 100vw, 58vw"
-                    className="object-cover"
+                    sizes="(max-width: 1024px) 100vw, 45vw"
+                    className="object-cover object-center"
                   />
                 </div>
               </ArchImageReveal>
